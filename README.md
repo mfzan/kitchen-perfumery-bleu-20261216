@@ -6,6 +6,8 @@
 
 Kitchen Blue: an original inspired-by perfume recipe in grams — 5.00 g of lemon, mint, grapefruit, ginger, cedarwood, sandalwood and incense oils in 45.00 g of perfumer's alcohol, with mixing, maceration and patch-test steps.
 
+The pyramid totals 1.20 g top, 1.20 g heart and 2.60 g base, so the woods anchor the citrus through the 14-day maceration. `main.py` asserts those sums, the 10% strength and the 800-character gate before writing.
+
 ## Run it
 
 ```sh
